@@ -51,52 +51,6 @@ Printer-Job-Scheduling-System/
 └── README.md
 ```
 
-## 🚀 How to Run the Project
-
-### Step 1: Clone the Repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
-```
-
-### Step 2: Open the Project Folder
-
-```bash
-cd Printer-Job-Scheduling-System
-```
-
-### Step 3: Compile the C Program
-
-```bash
-gcc printer.c -o printer.exe
-```
-
-### Step 4: Run the Program
-
-```bash
-.\printer.exe
-```
-
-## 💻 Sample Output
-
-```text
-========== PRINTER JOB SCHEDULING SYSTEM ==========
-
-1. Add New Print Job
-2. Print Next Job
-3. Display Pending Jobs
-4. Show Next Job
-5. Exit
-
-Enter your choice: 1
-
-Enter document name: Assignment
-Enter number of pages: 10
-
-Print job added successfully!
-Your Job ID is: 1
-```
-
 ## 📚 Functions Used
 
 | Function | Description |
